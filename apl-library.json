@@ -1,20 +1,20 @@
 {
-  "name": "pydantic_tes",
-  "package": "pydantic-tes",
-  "version": "1.0.0",
-  "title": "مكتبة pydantic_tes — مكتبة pydantictes للغة APL للغة APL",
-  "description": "مكتبة pydantictes للغة APL. كلمات عربية للغة APL تلف حزمة pydantictes.",
-  "entry": "pydantic_tes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pydantic-tes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pydantic_tes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_tes"
+ "name": "pydantic_tes",
+ "package": "pydantic-tes",
+ "version": "1.0.0",
+ "title": "مكتبة pydantic_tes للغة APL",
+ "description": "مكتبة pydantictes للغة APL. كلمات عربية للغة APL تلف حزمة pydantictes.",
+ "entry": "pydantic_tes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pydantic-tes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pydantic_tes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_tes"
 }
