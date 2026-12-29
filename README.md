@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pydantic_tes للغة APL
 
 مكتبة pydantictes للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydantictes`.
